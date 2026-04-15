@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Bonzo-Final_Project/static/css/main.84995656.css",
+    "main.js": "/Bonzo-Final_Project/static/js/main.00eecd6d.js",
+    "index.html": "/Bonzo-Final_Project/index.html",
+    "main.84995656.css.map": "/Bonzo-Final_Project/static/css/main.84995656.css.map",
+    "main.00eecd6d.js.map": "/Bonzo-Final_Project/static/js/main.00eecd6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84995656.css",
+    "static/js/main.00eecd6d.js"
+  ]
+}
